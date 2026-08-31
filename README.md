@@ -63,7 +63,7 @@ The client sends a POST request to create a new payment.
 
 The API returns **201 Created** and initially sets the payment status to **PENDING** while the payment is being processed.
 
-![Create Payment](create-payment.png.png)
+![Create Payment](create-payment.png)
 
 ---
 
@@ -73,7 +73,7 @@ The client can use the generated `paymentId` to retrieve the payment.
 
 After asynchronous processing is completed, the payment status changes from **PENDING** to **SUCCESS**.
 
-![Payment Success](get-payment-success.png.png)
+![Payment Success](get-payment-success.png)
 
 ---
 

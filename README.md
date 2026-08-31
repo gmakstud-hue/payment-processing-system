@@ -143,3 +143,15 @@ Update Status to SUCCESS
 GET /payments/{paymentId}  
 ↓  
 Return Payment Status
+## 🐳 Docker Deployment
+
+The complete application can run using Docker Compose.
+
+Docker Compose starts two containers:
+
+- **Payment Processing App** — runs the Spring Boot REST API
+- **PostgreSQL** — stores the payment information
+
+Both containers are running successfully:
+
+![Docker Containers Running](docker-containers-running.png)

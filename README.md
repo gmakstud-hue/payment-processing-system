@@ -55,6 +55,55 @@ Status Update
 ```http
 POST /payments
 ```
+
+## 🚀 How to Run the Project
+
+### Requirements
+
+Make sure you have:
+
+- Java 17
+- Docker Desktop
+- Git
+
+### Clone the Project
+
+```bash
+git clone https://github.com/gmakstud-hue/payment-processing-system.git
+cd payment-processing-system
+```
+
+### Start the Application
+
+```bash
+docker compose up --build
+```
+
+Docker Compose will start:
+
+- Spring Boot Payment Processing Application
+- PostgreSQL Database
+
+The application runs at:
+
+```text
+http://localhost:8080
+```
+
+### Test the API
+
+Create a payment:
+
+```text
+POST /payments
+```
+
+Check the payment:
+
+```text
+GET /payments/{paymentId}
+```
+
 ## 📸 API Demo
 
 ### 1. Create a Payment
